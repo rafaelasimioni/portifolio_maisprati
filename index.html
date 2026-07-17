@@ -6,133 +6,111 @@
     <title>Portfólio | Rafaela Simioni</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
  
-  <header>
-    <div class="topo-header">
+  
+<body>
+    <div class="site">
+    <header>
         
-        <a href="index.html"><img src="images/icone.png" alt="ícone com as iniciais RSA" class="icone"></a>
-
-        <div class="inicio">
+        <div class="topo-header">
+            <a href="index.html"><img src="images/icone.png" alt="ícone com as iniciais RSA" class="icone"></a>
+            
+            <a href="mailto:rsimionideavila@gmail.com" class="email">
+                <i class="fa-solid fa-envelope"></i>
+                rsimionideavila@gmail.com
+            </a>
+        
+           
+            <nav>
+                <ul>
+                    <li><a href="curriculo.html">Currículo</a></li>
+                    <li><a href="">Projetos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="menu-mobile">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div> 
+        <div class="nome">
             <h1>Rafaela Simioni de Ávila</h1>
             <p>DESENVOLVEDORA FULL STACK</p>
     
-        </div>
-        <nav>
-            <ul>
-                <li><a href="curriculo.html">Currículo</a></li>
-                <li><a href="">Projetos</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
-    </div> 
-  
-    <div class="container-imagem">
+        </div> 
+    </header>
 
+    <div class="container-imagem" >
+    
         <img src="images/eu.png" alt="Desenho de Rafaela" class="imagem-desenho">
-
+   
     <div class="texto">
             Olá! Eu sou a Rafaela 👋
+            <br>
+            Sou estudante de Análise e Desenvolvimento de Sistemas e Desenvolvedora Javascript Full Stack Júnior.
+
+            <img src="images/computadores.png" alt="">
     </div>
-   
-</header>
-<body>
+
     <main>
-        <section id="inicio">
-
-            <h2>Bem-vindo ao meu portfólio!</h2>
-
-            <p>
-                Conheça um pouco da minha trajetória, dos projetos que desenvolvi
-                e entre em contato comigo.
-            </p>
-
-            <button id="btnSaibaMais">
-                Conheça meus projetos
-            </button>
-
-        </section>
-
-       
-        <section id="historia">
-
-            <h2>Minha História</h2>
-
-            <p>
-                Sou estudante de Análise e Desenvolvimento de Sistemas e atualmente
-                estou em transição de carreira para a área de Tecnologia.
-            </p>
-
-            <p>
-                Tenho foco no desenvolvimento Back-end utilizando Java, Spring Boot,
-                bancos de dados relacionais e versionamento com Git.
-            </p>
-
-            <p>
-                Meu objetivo é conquistar uma oportunidade como desenvolvedora
-                júnior e continuar evoluindo profissionalmente através de novos
-                desafios.
-            </p>
-
-        </section>
-
         <!-- Projetos -->
         <section id="projetos">
 
             <h2>Projetos</h2>
 
-            <div class="cards">
-
-                <article class="card">
-
-                    <h3>Rede Social para Ciclistas</h3>
-
-                    <p>
-                        Projeto desenvolvido utilizando Java, Spring Boot,
-                        React e PostgreSQL.
-                    </p>
-
-                </article>
-
-                <article class="card">
-
-                    <h3>Sistema de Cadastro</h3>
-
-                    <p>
-                        Aplicação para gerenciamento de usuários com autenticação.
-                    </p>
-
-                </article>
-
-                <article class="card">
-
-                    <h3>Portfólio Pessoal</h3>
-
-                    <p>
-                        Site desenvolvido utilizando HTML, CSS e JavaScript.
-                    </p>
-
-                </article>
-
+            <div class="cards" id="cards-projetos">
+                
             </div>
 
         </section>
 
+        <section id="curiosidades">
+          
+            <h2>Curiosidades sobre mim!</h2>
+            <div class="box-curiosidades">
+            <div class="curiosidade">
+                <h3>Transição de Carreira</h3>
+                <p>Graduada em Direito com carteira da OAB e em transição para a área da tecnologia</p>
+                <img src="" alt="">
+            </div>
+            <div class="curiosidade">
+                <h3>Companheiro Diário</h3>
+                <p>Claro que estou falando de um bom café <i class="fa-solid fa-mug-saucer"></i></p>
+            </div>
+            <div class="curiosidade">
+                <h3>Hobbies</h3>
+                <p>Leitura</p>
+                <p>Séries e Filmes</p>
+                <p>Crochê</p>
+            </div>
+                
+            
+
+        </div>
+
+        </section>
+
+
+        
        
     </main>
 
-    <footer>
-
-        <p>
-            <a href="https://github.com/rafaelasimioni" target="_blank"><img src="images/github.png" alt="icon do github"></a> 
-            <a href="https://www.linkedin.com/in/rafaelasimionideavila/" target="_blank"> <img src="images/linkedin.png" alt="icon do linkedin"></a>
-            
-        </p>
-
-        <p>© 2026 Rafaela Simioni de Ávila</p>
-    </footer>
+    
 
     <script src="script.js"></script>
 
 </body>
+</div>
+<footer>
+
+    <p>Conecte-se comigo:</p>
+    <div class="redes">
+        <a href="https://github.com/rafaelasimioni" target="_blank"><img src="images/github.png" alt="icon do github"></a> 
+        <a href="https://www.linkedin.com/in/rafaelasimionideavila/" target="_blank"> <img src="images/linkedin.png" alt="icon do linkedin"></a> 
+    
+    </div>
+   
+    <p>© 2026 Rafaela Simioni de Ávila</p>
+</footer>
 </html>
