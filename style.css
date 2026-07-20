@@ -1,94 +1,103 @@
-*{
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+/* ================= RESET ================= */
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    
-    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+
 :root {
     --cor-fundo: #ffffff;
-    --cor-texto: rgb(80,80,80);
+    --cor-texto: #505050;
     --cor-header: #ffffff;
+    --cor-hover: #000;
 }
+
 html {
     scroll-behavior: smooth;
-
 }
 
-section {
-    
-    min-height: 50vh;
-    padding: 80px 10%;
-
-    opacity: 0;
-    transform: translateY(60px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-    
+body {
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-image: url("images/papel.jpg");
 }
 
-section.show {
-    opacity: 1;
-    transform: translateY(0);
+/* ================= LAYOUT GERAL ================= */
+
+.site {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,.15);
 }
 
-.icone{
-    width: 100px;
-    margin-left: 15px;
+/* ================= IMAGEM ================= */
 
-
-    
-    
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
-.topo-header{
+/* ================= HEADER ================= */
+
+header {
+    background: var(--cor-header);
+    padding: 20px clamp(16px, 5vw, 8%);
+}
+
+.topo-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-  
-   
-    
-}
-.acoes-header {
-    display: flex;
-    align-items: center;
     gap: 20px;
+    flex-wrap: wrap;
 }
 
-
-header {
-    min-height: 100vh;
-    display: block;
-    justify-content: center;
-    align-items: center;
-   
+.icone {
+    width: 90px;
 }
 
-
-
-body{
-    padding-top: 40px;
-    background: var(--cor-fundo);
+.email{
+    text-decoration: none;
     color: var(--cor-texto);
-
 }
 
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 20px;
+.email:hover{
+    font-weight: bold;
 }
 
+/* ================= APRESENTAÇÃO ================= */
 
-nav ul{
+.nome {
+    flex: 1;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.inicio h1 {
+    font-size: 2.5rem;
+}
+
+.inicio p {
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+/* ================= MENU ================= */
+
+nav ul {
     display: flex;
-    gap: 20px;
     list-style: none;
-    margin: 0;
-    padding: 0;
-    
-   
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -96,103 +105,301 @@ nav a {
     color: var(--cor-texto);
     font-size: 17px;
     font-weight: bold;
-    padding: 5px;
-    margin-right: 15px;
-    
-    
-       
+    padding: 8px;
+    border-radius: 5px;
+    transition: .3s;
+    box-shadow: 2px 3px 2px rgb(188, 188, 188);
 }
 
-nav a:hover{
-    padding: 5px 5px 5px 5px;
-   color: white;
-   background-color: black;
-   border-radius: 2px;
-   text-shadow: 1px 1px gray;
-   box-shadow: 5px 5px gray;
-   
-    
+nav a:hover {
+    background: var(--cor-hover);
+    color: white;
 }
+
+/* ================= FOTO ================= */
 
 .container-imagem {
     display: flex;
+    justify-content: center;
     align-items: center;
-    gap:30px;
-    margin-top: 100px;
-   
-    
+    gap: 40px;
+    flex-wrap: wrap;
+    margin: 50px auto;
+    padding: 0 20px;
 }
 
 .imagem-desenho {
-    margin-top: 0;
-    margin-left: 20px;
-    width: 500px;
-    border-radius: 100px;
-    box-shadow: 2px 10px 10px 2px gray ;
-    
+    max-width: 430px;
+    border-radius: 40px;
+    box-shadow: 0 10px 20px rgba(0,0,0,.2);
+    transition: .3s;
 }
 
-.imagem-desenho:hover{
-  box-shadow: 10px 10px 10px 10px gray;
-  
+.imagem-desenho:hover {
+    transform: scale(1.03);
 }
+
+/* ================= TEXTO ================= */
 
 .texto {
-    width: 300px;
-    padding: 20px;
-
+    max-width: 320px;
+    padding: 25px;
     background: #f5f5f5;
-    border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0,0,0,.15);
-
+    border-radius: 15px;
     opacity: 0;
-    transform: translateX(-20px);
-
-    transition: 0.4s;
+    transform: translateX(-30px);
+    transition: .4s;
 }
 
-.container-imagem:hover .texto {
+.container-imagem.show .texto {
     opacity: 1;
     transform: translateX(0);
 }
 
-.formulario{
-    
-    background-color: pink;
+/* ================= SECTIONS ================= */
+
+section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: .8s;
 }
 
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
 
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
 
+/* ================= BOTÕES ================= */
 
-.logo-area {
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+/* ================= CARDS ================= */
+
+.cards,
+#cards-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card,
+.card-projeto {
+    padding: 25px;
+    border-radius: 12px;
+    background: #f8f8f8;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    transition: .3s;
     display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card:hover,
+.card-projeto:hover {
+    transform: translateY(-8px);
+}
+
+/* ================= PROJETOS ================= */
+
+#projetos {
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 15x;
+    gap: 40px;
 }
 
-.curriculo{
-    background-color: pink;
+.card-projeto a {
+    margin-top: auto;
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-weight: bold;
 }
 
-.inicio{
-    margin-top: 0;
-    font-size: 18px;
-    
-    
-    
-}
+/* ================= FOOTER ================= */
 
-.inicio h1{
-    text-align: end;
-    padding-right: 0;
-}
-
-.inicio p{
-    text-align: center;
-    
-}
-
-footer{
-  
+footer {
+    padding: 40px 20px;
     text-align: center;
 }
+
+
+
+
+/* ================= MENU MOBILE ================= */
+
+.menu-mobile {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ================= CURSORS / CURIOUS ================= */
+
+.curiosidade {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.curiosidade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ================= FORM ================= */
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f5f5f5;
+}
+
+/* ================= RESPONSIVO ================= */
+
+@media (max-width: 768px) {
+
+    .topo-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nome {
+        margin-top: 40px;
+        width: 100%;
+    }
+
+    .inicio h1 {
+        font-size: 2rem;
+    }
+
+    .inicio p {
+        font-size: 1rem;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+    }
+
+    nav.ativo {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container-imagem {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagem-desenho {
+        max-width: 280px;
+    }
+
+    section {
+        padding: 60px 16px;
+    }
+}
+
+.curriculo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.redes a img {
+    width: 30px;
+    height: 30px;
+    display: block;
+    transition: transform .3s;
+}
+
+.redes a img:hover {
+    transform: scale(1.15);
+}
+
+.botao-curriculo{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 24px;
+    background:#2f2f2f;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.botao-curriculo:hover{
+    background:#000;
+    transform:translateY(-2px);
+}
+
+#curriculo{
+    margin-top: 100px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#curriculo p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+
